@@ -4,13 +4,13 @@
 #
 #    pip-compile --generate-hashes --no-index --output-file=requirements.txt --strip-extras --unsafe-package=cffi --unsafe-package=cryptography --unsafe-package=markupsafe --unsafe-package=pycparser --unsafe-package=pyyaml requirements.in
 #
-ansible==14.6.0 \
-    --hash=sha256:47cd013f4b6462f15b65485d09b713ae64697036733078f0623f636a94f5df45 \
-    --hash=sha256:a9d06a68d73a06eb4651ac7ea0c3b0ad18ddffbdb4feb745855dea70e8891e75
+ansible==15.1.0 \
+    --hash=sha256:17d608b6d4e6f6425f0cd1f53dd055fd24f2ea5928e405cf32dcf4b922902fbf \
+    --hash=sha256:41746068bc0a87f9d574af37a2ad0666731e173ba6c92757643979db59c0f4d9
     # via -r requirements.in
-ansible-core==2.21.6 \
-    --hash=sha256:3fa05b4b1af69f2fa19b49dde8edd5a23e693c2c1c3bda2d85fce73bd6cfc36d \
-    --hash=sha256:c1fc3cbe821176ba4227b1cae8c748e1d28d42dde605e807d23c58f71b6d1a74
+ansible-core==2.22.1 \
+    --hash=sha256:12faa3d9d61e4334bc8b38be6bb896196feafd240778c119f31e901329a79b59 \
+    --hash=sha256:6e6d1a811f23e811b3279ffc18d856a885647402f60d342276885ba9d5e70475
     # via ansible
 certifi==2026.10.19 \
     --hash=sha256:035c1e85572b141bf1c3a3eff0e33a8eb74917522f2559075ff8d2fea780a1ae \
